@@ -120,5 +120,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2c46f2a2ab60ec444990231892a0383c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  bumpForce: 2
+  bumpForce: 1.5
   points: 100
