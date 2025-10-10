@@ -6,10 +6,18 @@ public class Bumper : MonoBehaviour
 {
     public float bumpForce = 2f;
     public int points = 100;
+
+    private AudioSource sfx;
+    private void Start()
+    {
+        sfx = GetComponentInChildren<AudioSource>();
+    }
     private void OnCollisionEnter(Collision collision)
     {
         if (collision.transform.CompareTag("PlayerBall"))
         {
+            sfx.Play();
+
             Vector3 myCenter = transform.position;
             Vector3 contactPoint = collision.GetContact(0).point;
 
